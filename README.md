@@ -6,7 +6,7 @@ Static site for CinderStack Labs, deployed on Cloudflare Workers (static assets)
 - `wrangler.jsonc` tells Cloudflare to serve `public/`.
 
 ## Cloudflare settings (Workers Builds, connected to this repo)
-- Project name: `cinderstack-labs` (must match `name` in wrangler.jsonc)
+- Worker name: `web` (must match `name` in wrangler.jsonc). Live: https://web.cinderstacklabs.workers.dev
 - Build command: (empty)
 - Deploy command: `npx wrangler deploy`
 - Preview command: `npx wrangler versions upload`
