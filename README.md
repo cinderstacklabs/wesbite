@@ -1,10 +1,14 @@
 # CinderStack Labs website
 
-Static site for CinderStack Labs, deployed on Cloudflare Pages.
+Static site for CinderStack Labs, deployed on Cloudflare Workers (static assets).
 
-- Live: https://cinderstack-labs.pages.dev
-- Files: `index.html`, `favicon.svg` (no build step)
+- Site files live in `public/` (`index.html`, `favicon.svg`). No build step.
+- `wrangler.jsonc` tells Cloudflare to serve `public/`.
 
-## Deploy
-Cloudflare Pages → connect this repo → Framework preset: None, Build command: (empty), Output directory: `/`.
+## Cloudflare settings
+- Project name: `cinderstack-labs` (must match `name` in wrangler.jsonc)
+- Build command: (empty)
+- Deploy command: `npx wrangler deploy`
+- Preview command: `npx wrangler versions upload`
+
 Every push to `main` deploys automatically.
