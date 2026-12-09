@@ -124,6 +124,13 @@ header{position:sticky;top:0;z-index:10;background:rgba(18,18,18,.88);backdrop-f
 .offer p{color:var(--muted);font-size:15px;margin:0 0 18px;flex:1}
 .offer ul{margin:0;padding:0;list-style:none;font-size:14.5px;color:#D6D6D3}
 .offer li{padding:6px 0;border-top:1px solid var(--line)}
+.offer.featured{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 40px;align-items:center;margin-bottom:20px;
+  border-color:#4A3226;background:linear-gradient(135deg,#1F1612 0,#1A1A1A 65%)}
+.offer.featured h3{font-size:26px}
+.offer.featured .quote{font-family:var(--display);font-size:19px;color:var(--text);margin:0 0 12px}
+.offer.featured .new{display:inline-block;font-size:12px;font-weight:600;color:#141414;background:var(--ember-soft);border-radius:999px;padding:2px 9px;margin-right:8px}
+.offer.featured .btn{margin-top:18px}
+@media (max-width:900px){.offer.featured{grid-template-columns:1fr}}
 
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
@@ -393,6 +400,22 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--dim);font-siz
         <h2>Fixed scope. Fixed fee. Clear outcome.</h2>
         <p>Start small, see the quality of the work, then decide what's next.</p>
       </div>
+      <article class="offer featured" id="vacation-cover">
+        <div>
+          <div class="dur"><span class="new">New</span>By the week · no long-term contract</div>
+          <h3>Vacation Cover</h3>
+          <p class="quote">"I can't take a vacation. Who'll keep the platform up?"</p>
+          <p>You shouldn't have to choose between burning out and risking downtime. A senior SRE watches your platform while you're away, and you come back to a report, not a fire.</p>
+          <a class="btn btn-primary" href="mailto:cinderstacklabs@gmail.com?subject=Vacation%20Cover%20enquiry">Book a week of cover</a>
+        </div>
+        <ul>
+          <li>1-hour handover, least-privilege access</li>
+          <li>Pre-departure security &amp; health check by our AI agent</li>
+          <li>Alerts routed to us, incidents handled</li>
+          <li>Only pre-approved changes, every action logged</li>
+          <li>Daily WhatsApp update and a handover report when you're back</li>
+        </ul>
+      </article>
       <div class="offers">
         <article class="offer">
           <div class="dur">0 → 1 · 3–4 weeks</div>
