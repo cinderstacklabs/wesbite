@@ -12,3 +12,6 @@ Static site for CinderStack Labs, deployed on Cloudflare Workers (static assets)
 - Preview command: `npx wrangler versions upload`
 
 Every push to `main` deploys automatically.
+
+## Disaster recovery
+If GitHub is down, follow [RUNBOOK.md](RUNBOOK.md): push to a `hotfix/*` branch on the Entire mirror and deploy with the Buildkite backup pipeline (`.buildkite/pipeline.yml`) or `scripts/deploy-breakglass.sh`.

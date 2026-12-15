@@ -1,0 +1,12 @@
+# Fails a PR if wrangler.jsonc changes without updating the Buildkite backup pipeline.
+name: DR drift check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: .buildkite/scripts/check-drift.sh
